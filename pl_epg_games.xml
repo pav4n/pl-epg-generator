@@ -60,54 +60,6 @@
   <channel id="tottenhamhotspur.epl">
     <display-name>Tottenham Hotspur FC</display-name>
   </channel>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="bournemouth.epl">
-    <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
-  </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="bournemouth.epl">
     <title lang="en">Next: vs Coventry City FC (Sat 19 Dec @ 15:00)</title>
     <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
@@ -540,57 +492,57 @@
     <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="bournemouth.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="bournemouth.epl">
     <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="arsenal.epl">
-    <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="bournemouth.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="arsenal.epl">
     <title lang="en">Next: vs Manchester United FC (Sun 20 Dec @ 16:30)</title>
@@ -1024,57 +976,53 @@
     <title lang="en">Next: vs @Crystal Palace FC (Sun 27 Dec @ 19:00)</title>
     <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261227103000 +0000" stop="20261227105107 +0000" channel="arsenal.epl">
+  <programme start="20261227103000 +0000" stop="20261227123000 +0000" channel="arsenal.epl">
     <title lang="en">Next: vs @Crystal Palace FC (Sun 27 Dec @ 19:00)</title>
     <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227123000 +0000" stop="20261227143000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Sun 27 Dec @ 19:00)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Sun 27 Dec @ 19:00)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Crystal Palace FC (Sun 27 Dec @ 19:00)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227183000 +0000" stop="20261227210000 +0000" channel="arsenal.epl">
+    <title lang="en">LIVE: Crystal Palace FC vs Arsenal FC</title>
+    <desc lang="en">Premier League Matchday 17 - Kickoff 19:00 UK (Sun 27 Dec).</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Fulham FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Fulham FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Fulham FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Fulham FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Fulham FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Fulham FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="astonvilla.epl">
-    <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="arsenal.epl">
+    <title lang="en">Next: vs @Fulham FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="astonvilla.epl">
     <title lang="en">Next: vs @Chelsea FC (Mon 21 Dec @ 20:00)</title>
@@ -1508,57 +1456,53 @@
     <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227103000 +0000" stop="20261227105107 +0000" channel="astonvilla.epl">
+  <programme start="20261227103000 +0000" stop="20261227123000 +0000" channel="astonvilla.epl">
     <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227123000 +0000" stop="20261227143000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227183000 +0000" stop="20261227203000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227203000 +0000" stop="20261227223000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227223000 +0000" stop="20261228003000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228003000 +0000" stop="20261228023000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228023000 +0000" stop="20261228043000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228043000 +0000" stop="20261228063000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228063000 +0000" stop="20261228083000 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="brentford.epl">
-    <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228083000 +0000" stop="20261228102453 +0000" channel="astonvilla.epl">
+    <title lang="en">Next: vs Liverpool FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="brentford.epl">
     <title lang="en">Next: vs Newcastle United FC (Sat 19 Dec @ 12:30)</title>
@@ -1988,57 +1932,57 @@
     <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="brentford.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="brentford.epl">
     <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="brightonandhovealbion.epl">
-    <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="brentford.epl">
+    <title lang="en">Next: vs @Coventry City FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="brightonandhovealbion.epl">
     <title lang="en">Next: vs Ipswich Town FC (Sun 20 Dec @ 14:00)</title>
@@ -2472,57 +2416,57 @@
     <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="brightonandhovealbion.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="brightonandhovealbion.epl">
     <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="chelsea.epl">
-    <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
-    <desc lang="en">Upcoming: Chelsea FC vs Aston Villa FC. Kickoff at 20:00 UK on Mon 21 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="brightonandhovealbion.epl">
+    <title lang="en">Next: vs @Tottenham Hotspur FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="chelsea.epl">
     <title lang="en">Next: vs Aston Villa FC (Mon 21 Dec @ 20:00)</title>
@@ -2956,57 +2900,57 @@
     <title lang="en">Next: vs @Coventry City FC (Sun 27 Dec @ 14:00)</title>
     <desc lang="en">Upcoming: Coventry City FC vs Chelsea FC. Kickoff at 14:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261227100000 +0000" stop="20261227105107 +0000" channel="chelsea.epl">
+  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="chelsea.epl">
     <title lang="en">Next: vs @Coventry City FC (Sun 27 Dec @ 14:00)</title>
     <desc lang="en">Upcoming: Coventry City FC vs Chelsea FC. Kickoff at 14:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227120000 +0000" stop="20261227133000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Coventry City FC (Sun 27 Dec @ 14:00)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Chelsea FC. Kickoff at 14:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227133000 +0000" stop="20261227160000 +0000" channel="chelsea.epl">
+    <title lang="en">LIVE: Coventry City FC vs Chelsea FC</title>
+    <desc lang="en">Premier League Matchday 17 - Kickoff 14:00 UK (Sun 27 Dec).</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="coventrycity.epl">
-    <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: AFC Bournemouth vs Coventry City FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228100000 +0000" stop="20261228102453 +0000" channel="chelsea.epl">
+    <title lang="en">Next: vs @Ipswich Town FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="coventrycity.epl">
     <title lang="en">Next: vs @AFC Bournemouth (Sat 19 Dec @ 15:00)</title>
@@ -3440,57 +3384,61 @@
     <title lang="en">Next: vs Chelsea FC (Sun 27 Dec @ 14:00)</title>
     <desc lang="en">Upcoming: Coventry City FC vs Chelsea FC. Kickoff at 14:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="coventrycity.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="coventrycity.epl">
     <title lang="en">Next: vs Chelsea FC (Sun 27 Dec @ 14:00)</title>
     <desc lang="en">Upcoming: Coventry City FC vs Chelsea FC. Kickoff at 14:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Chelsea FC (Sun 27 Dec @ 14:00)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Chelsea FC. Kickoff at 14:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Chelsea FC (Sun 27 Dec @ 14:00)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Chelsea FC. Kickoff at 14:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227133000 +0000" stop="20261227160000 +0000" channel="coventrycity.epl">
+    <title lang="en">LIVE: Coventry City FC vs Chelsea FC</title>
+    <desc lang="en">Premier League Matchday 17 - Kickoff 14:00 UK (Sun 27 Dec).</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="crystalpalace.epl">
-    <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228102453 +0000" channel="coventrycity.epl">
+    <title lang="en">Next: vs Brentford FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Coventry City FC vs Brentford FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="crystalpalace.epl">
     <title lang="en">Next: vs @Sunderland AFC (Sun 20 Dec @ 14:00)</title>
@@ -3924,57 +3872,57 @@
     <title lang="en">Next: vs Arsenal FC (Sun 27 Dec @ 19:00)</title>
     <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261227100000 +0000" stop="20261227105107 +0000" channel="crystalpalace.epl">
+  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="crystalpalace.epl">
     <title lang="en">Next: vs Arsenal FC (Sun 27 Dec @ 19:00)</title>
     <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227120000 +0000" stop="20261227140000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs Arsenal FC (Sun 27 Dec @ 19:00)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs Arsenal FC (Sun 27 Dec @ 19:00)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs Arsenal FC (Sun 27 Dec @ 19:00)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs Arsenal FC (Sun 27 Dec @ 19:00)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs Arsenal FC. Kickoff at 19:00 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227183000 +0000" stop="20261227210000 +0000" channel="crystalpalace.epl">
+    <title lang="en">LIVE: Crystal Palace FC vs Arsenal FC</title>
+    <desc lang="en">Premier League Matchday 17 - Kickoff 19:00 UK (Sun 27 Dec).</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs AFC Bournemouth (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs AFC Bournemouth (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs AFC Bournemouth (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs AFC Bournemouth (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs AFC Bournemouth (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs AFC Bournemouth (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="everton.epl">
-    <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="crystalpalace.epl">
+    <title lang="en">Next: vs AFC Bournemouth (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Crystal Palace FC vs AFC Bournemouth. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="everton.epl">
     <title lang="en">Next: vs @Nottingham Forest FC (Sun 20 Dec @ 14:00)</title>
@@ -4408,57 +4356,57 @@
     <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="everton.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="everton.epl">
     <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="fulham.epl">
-    <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="everton.epl">
+    <title lang="en">Next: vs Manchester City FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="fulham.epl">
     <title lang="en">Next: vs @Leeds United FC (Sat 19 Dec @ 15:00)</title>
@@ -4892,57 +4840,57 @@
     <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="fulham.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="fulham.epl">
     <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="hullcity.epl">
-    <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="fulham.epl">
+    <title lang="en">Next: vs Arsenal FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Fulham FC vs Arsenal FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="hullcity.epl">
     <title lang="en">Next: vs @Manchester City FC (Sat 19 Dec @ 15:00)</title>
@@ -5376,57 +5324,57 @@
     <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261227093000 +0000" stop="20261227105107 +0000" channel="hullcity.epl">
+  <programme start="20261227093000 +0000" stop="20261227113000 +0000" channel="hullcity.epl">
     <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227113000 +0000" stop="20261227133000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227133000 +0000" stop="20261227153000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227173000 +0000" stop="20261227193000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227193000 +0000" stop="20261227213000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227213000 +0000" stop="20261227233000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227233000 +0000" stop="20261228013000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228013000 +0000" stop="20261228033000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228033000 +0000" stop="20261228053000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228053000 +0000" stop="20261228073000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228073000 +0000" stop="20261228093000 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="ipswichtown.epl">
-    <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Brighton &amp; Hove Albion FC vs Ipswich Town FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228093000 +0000" stop="20261228102453 +0000" channel="hullcity.epl">
+    <title lang="en">Next: vs Leeds United FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="ipswichtown.epl">
     <title lang="en">Next: vs @Brighton &amp; Hove Albion FC (Sun 20 Dec @ 14:00)</title>
@@ -5860,57 +5808,57 @@
     <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="ipswichtown.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="ipswichtown.epl">
     <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="leedsunited.epl">
-    <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Leeds United FC vs Fulham FC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="ipswichtown.epl">
+    <title lang="en">Next: vs Chelsea FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Ipswich Town FC vs Chelsea FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="leedsunited.epl">
     <title lang="en">Next: vs Fulham FC (Sat 19 Dec @ 15:00)</title>
@@ -6348,57 +6296,53 @@
     <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261227103000 +0000" stop="20261227105107 +0000" channel="leedsunited.epl">
+  <programme start="20261227103000 +0000" stop="20261227123000 +0000" channel="leedsunited.epl">
     <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227123000 +0000" stop="20261227143000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227183000 +0000" stop="20261227203000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227203000 +0000" stop="20261227223000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227223000 +0000" stop="20261228003000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228003000 +0000" stop="20261228023000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228023000 +0000" stop="20261228043000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228043000 +0000" stop="20261228063000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228063000 +0000" stop="20261228083000 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="liverpool.epl">
-    <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228083000 +0000" stop="20261228102453 +0000" channel="leedsunited.epl">
+    <title lang="en">Next: vs @Hull City AFC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Hull City AFC vs Leeds United FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="liverpool.epl">
     <title lang="en">Next: vs Tottenham Hotspur FC (Sat 19 Dec @ 17:30)</title>
@@ -6832,57 +6776,57 @@
     <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227093000 +0000" stop="20261227105107 +0000" channel="liverpool.epl">
+  <programme start="20261227093000 +0000" stop="20261227113000 +0000" channel="liverpool.epl">
     <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227113000 +0000" stop="20261227133000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227133000 +0000" stop="20261227153000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227173000 +0000" stop="20261227193000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227193000 +0000" stop="20261227213000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227213000 +0000" stop="20261227233000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261227233000 +0000" stop="20261228013000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228013000 +0000" stop="20261228033000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228033000 +0000" stop="20261228053000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228053000 +0000" stop="20261228073000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228073000 +0000" stop="20261228093000 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="manchestercity.epl">
-    <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
-    <desc lang="en">Upcoming: Manchester City FC vs Hull City AFC. Kickoff at 15:00 UK on Sat 19 Dec.</desc>
+  <programme start="20261228093000 +0000" stop="20261228102453 +0000" channel="liverpool.epl">
+    <title lang="en">Next: vs @Aston Villa FC (Wed 30 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Aston Villa FC vs Liverpool FC. Kickoff at 20:15 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="manchestercity.epl">
     <title lang="en">Next: vs Hull City AFC (Sat 19 Dec @ 15:00)</title>
@@ -7320,57 +7264,57 @@
     <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261227100000 +0000" stop="20261227105107 +0000" channel="manchestercity.epl">
+  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="manchestercity.epl">
     <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
     <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227120000 +0000" stop="20261227140000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="manchesterunited.epl">
-    <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
-    <desc lang="en">Upcoming: Arsenal FC vs Manchester United FC. Kickoff at 16:30 UK on Sun 20 Dec.</desc>
+  <programme start="20261228100000 +0000" stop="20261228102453 +0000" channel="manchestercity.epl">
+    <title lang="en">Next: vs @Everton FC (Tue 29 Dec @ 20:15)</title>
+    <desc lang="en">Upcoming: Everton FC vs Manchester City FC. Kickoff at 20:15 UK on Tue 29 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="manchesterunited.epl">
     <title lang="en">Next: vs @Arsenal FC (Sun 20 Dec @ 16:30)</title>
@@ -7804,57 +7748,53 @@
     <title lang="en">Next: vs Nottingham Forest FC (Sun 27 Dec @ 16:30)</title>
     <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261227103000 +0000" stop="20261227105107 +0000" channel="manchesterunited.epl">
+  <programme start="20261227103000 +0000" stop="20261227123000 +0000" channel="manchesterunited.epl">
     <title lang="en">Next: vs Nottingham Forest FC (Sun 27 Dec @ 16:30)</title>
     <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227123000 +0000" stop="20261227143000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Sun 27 Dec @ 16:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227143000 +0000" stop="20261227160000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Sun 27 Dec @ 16:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227160000 +0000" stop="20261227183000 +0000" channel="manchesterunited.epl">
+    <title lang="en">LIVE: Manchester United FC vs Nottingham Forest FC</title>
+    <desc lang="en">Premier League Matchday 17 - Kickoff 16:30 UK (Sun 27 Dec).</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227183000 +0000" stop="20261227203000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227203000 +0000" stop="20261227223000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227223000 +0000" stop="20261228003000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228003000 +0000" stop="20261228023000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228023000 +0000" stop="20261228043000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228043000 +0000" stop="20261228063000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228063000 +0000" stop="20261228083000 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="newcastleunited.epl">
-    <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
-    <desc lang="en">Upcoming: Brentford FC vs Newcastle United FC. Kickoff at 12:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228083000 +0000" stop="20261228102453 +0000" channel="manchesterunited.epl">
+    <title lang="en">Next: vs Sunderland AFC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="newcastleunited.epl">
     <title lang="en">Next: vs @Brentford FC (Sat 19 Dec @ 12:30)</title>
@@ -8288,57 +8228,57 @@
     <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227100000 +0000" stop="20261227105107 +0000" channel="newcastleunited.epl">
+  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="newcastleunited.epl">
     <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227120000 +0000" stop="20261227140000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="nottinghamforest.epl">
-    <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Nottingham Forest FC vs Everton FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228100000 +0000" stop="20261228102453 +0000" channel="newcastleunited.epl">
+    <title lang="en">Next: vs Nottingham Forest FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="nottinghamforest.epl">
     <title lang="en">Next: vs Everton FC (Sun 20 Dec @ 14:00)</title>
@@ -8772,57 +8712,53 @@
     <title lang="en">Next: vs @Manchester United FC (Sun 27 Dec @ 16:30)</title>
     <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261227100000 +0000" stop="20261227105107 +0000" channel="nottinghamforest.epl">
+  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="nottinghamforest.epl">
     <title lang="en">Next: vs @Manchester United FC (Sun 27 Dec @ 16:30)</title>
     <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227120000 +0000" stop="20261227140000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Manchester United FC (Sun 27 Dec @ 16:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Manchester United FC (Sun 27 Dec @ 16:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Nottingham Forest FC. Kickoff at 16:30 UK on Sun 27 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227160000 +0000" stop="20261227183000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">LIVE: Manchester United FC vs Nottingham Forest FC</title>
+    <desc lang="en">Premier League Matchday 17 - Kickoff 16:30 UK (Sun 27 Dec).</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227183000 +0000" stop="20261227203000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227203000 +0000" stop="20261227223000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261227223000 +0000" stop="20261228003000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228003000 +0000" stop="20261228023000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228023000 +0000" stop="20261228043000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228043000 +0000" stop="20261228063000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228063000 +0000" stop="20261228083000 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="sunderland.epl">
-    <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
-    <desc lang="en">Upcoming: Sunderland AFC vs Crystal Palace FC. Kickoff at 14:00 UK on Sun 20 Dec.</desc>
+  <programme start="20261228083000 +0000" stop="20261228102453 +0000" channel="nottinghamforest.epl">
+    <title lang="en">Next: vs @Newcastle United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Newcastle United FC vs Nottingham Forest FC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="sunderland.epl">
     <title lang="en">Next: vs Crystal Palace FC (Sun 20 Dec @ 14:00)</title>
@@ -9256,57 +9192,57 @@
     <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="sunderland.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="sunderland.epl">
     <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="tottenhamhotspur.epl">
-    <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
-    <desc lang="en">Upcoming: Liverpool FC vs Tottenham Hotspur FC. Kickoff at 17:30 UK on Sat 19 Dec.</desc>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="sunderland.epl">
+    <title lang="en">Next: vs @Manchester United FC (Wed 30 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Manchester United FC vs Sunderland AFC. Kickoff at 19:30 UK on Wed 30 Dec.</desc>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="tottenhamhotspur.epl">
     <title lang="en">Next: vs @Liverpool FC (Sat 19 Dec @ 17:30)</title>
@@ -9740,7 +9676,55 @@
     <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227105107 +0000" channel="tottenhamhotspur.epl">
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="tottenhamhotspur.epl">
+    <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
+    <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228102453 +0000" channel="tottenhamhotspur.epl">
     <title lang="en">Next: vs Brighton &amp; Hove Albion FC (Tue 29 Dec @ 19:30)</title>
     <desc lang="en">Upcoming: Tottenham Hotspur FC vs Brighton &amp; Hove Albion FC. Kickoff at 19:30 UK on Tue 29 Dec.</desc>
   </programme>
